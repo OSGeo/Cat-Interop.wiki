@@ -121,6 +121,7 @@ Here's some examples of what the content of a <dct:references> element would loo
 }
 
 /* OpenSearch link in ESIP discovery/data cast
+
 {
 "link":"http:// http://mirador.gsfc.nasa.gov/cgi-bin/mirador/collectionlist.pl?keyword={searchTerms}",
 "rel":"search",
@@ -132,6 +133,7 @@ Here's some examples of what the content of a <dct:references> element would loo
 }
 
 /* OpenDAP endpoint
+
 {
 "link":"http://test.opendap.org:80/opendap/data/nc/ber-2002-10-01.nc.nc",
 "rel":"download",
