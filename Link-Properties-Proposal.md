@@ -90,4 +90,54 @@ These might logically be implemented as parameter key-value pairs.
 see  [Content model for hypermedia affordances](https://github.com/usgin/usginspecs/blob/master/MetadataAsHypermediaApp.docx?raw=true) Appendix 1 for example link properties for various kinds of services and end points. 
 	
 	
-	
+Here's some examples of what the content of a <dct:references> element would look like if a JSON representation of this link representation was used as the encoding for a machine actionable link:
+
+
+{
+	"link":"http://mirador.gsfc.nasa.gov/mirador-plugin-search.xml",
+	"rel":"documentation",
+	"title":"OpenSearch description for accessing this colleciton",
+	"type":"application/opensearchdescription+xml",
+	"profile":"http://commons.esipfed.org/ns/discovery/1.2/collectionCast#",
+	"description":"point to a search service from a ESIP collection cast entry"
+}
+
+{
+"link":"http://kgs.uky.edu/arcgis/services/aasggeothermal/ARSeismicHypocenters/MapServer/WFSServer?request=GetFeature&service=WFS&TypeName=Hypocenter&MaxFeatures=10",
+"rel":"download",
+"title":"Example WFS getFeature request for NGDS seismic event hypocenters",
+"type":"application/gml+xml",
+"overlayAPI":"OGC:WFS",
+"profile":"http://stategeothermaldata.org/uri-gin/aasg/xmlschema/hypocenter/1.7",
+"parameter":"typeName=Hypocenter"
+}
+
+{
+"link":"http://kgs.uky.edu/arcgis/services/aasggeothermal/ARSeismicHypocenters/MapServer/WFSServer?request=GetCapabilities",
+"rel":"documentation",
+"title":"Get the capabilities document for seismic event hypocenter WFS service",
+"type":"application/xml",
+"overlayAPI":"OGC:WFS"
+}
+
+/* OpenSearch link in ESIP discovery/data cast
+{
+"link":"http:// http://mirador.gsfc.nasa.gov/cgi-bin/mirador/collectionlist.pl?keyword={searchTerms}",
+"rel":"search",
+"title":"Search template for Mirador keyword search",
+"type":"application/atom+xml",
+"template":"http://a9.com/-/spec/opensearch/1.1",
+"profile":"http://commons.esipfed.org/ns/discovery/1.2/collectionCast#",
+"description":"Search service for a collection cast entry"
+}
+
+/* OpenDAP endpoint
+{
+"link":"http://test.opendap.org:80/opendap/data/nc/ber-2002-10-01.nc.nc",
+"rel":"download",
+"title":"example NetCDF file retrieval via OpenDAP",
+"type":"application/x-netcdf",
+"overlayAPI":"OpenDAP",
+"profile":"http://test.opendap.org:80/opendap/data/nc/ber-2002-10-01.nc.dds"
+}
+
