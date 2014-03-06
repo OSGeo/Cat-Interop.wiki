@@ -6,6 +6,8 @@ see [Content model for hypermedia affordances](https://github.com/usgin/usginspe
 
 ----------
 
+# Examples
+
 ## Table 6. Proposed properties for useful machine-actionable links ##
 
 <table>
