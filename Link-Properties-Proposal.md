@@ -6,8 +6,6 @@ see [Content model for hypermedia affordances](https://github.com/usgin/usginspe
 
 ----------
 
-# Examples
-
 ## Table 6. Proposed properties for useful machine-actionable links ##
 
 <table>
@@ -91,7 +89,7 @@ These might logically be implemented as parameter key-value pairs.
 
 see  [Content model for hypermedia affordances](https://github.com/usgin/usginspecs/blob/master/MetadataAsHypermediaApp.docx?raw=true) Appendix 1 for example link properties for various kinds of services and end points. 
 	
-	
+# Examples	
 Here's some examples of what the content of a <dct:references> element would look like if a JSON representation of this link representation was used as the encoding for a machine actionable link:
 
 
@@ -144,4 +142,3 @@ Here's some examples of what the content of a <dct:references> element would loo
 "overlayAPI":"OpenDAP",
 "profile":"http://test.opendap.org:80/opendap/data/nc/ber-2002-10-01.nc.dds"
 }
-
