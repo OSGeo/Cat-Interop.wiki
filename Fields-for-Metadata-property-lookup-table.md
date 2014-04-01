@@ -1,5 +1,3 @@
-# Fields for Metadata Property Lookup Resource #
-
 This document describes the fields included in a csv file maintained in GitHub by a community of metadata users and sofware developers wishing to implement functioning software based on links provided in Metadata or other web documents.
 
 The idea is to provide guidance on current practice and recommendations for the exact strings to be used in various information elements in JSON, XML, RDF etc. so that software developers know what strings to look for when parsing the documents and metadata or other content providers know what to put in the content elements in structured documents.
