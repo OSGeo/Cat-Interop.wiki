@@ -6,25 +6,25 @@ Note: this is a draft document, field names are proposed and open for discussion
 
 ## Fields ##
 
-**StringValue**: (*MANDATORY*, exactly 1, not nilable) The exact string that is used to populate a content element in a structured document. This is the preferred or recommended value that SHOULD be used in instance documents.
+**identifier**: (*MANDATORY*, exactly 1, not nilable) The exact string that is used to populate a content element in a structured document. This is the preferred or recommended value that SHOULD be used in instance documents.
 
-**Label**: (*MANDATORY*, exactly 1) free text label for what the value represents; this will be used to search/lookup values.
+**label**: (*MANDATORY*, exactly 1) free text label for what the value represents; this will be used to search/lookup values.
 
-**Alias**: (optional, 0..*) Abbreviated or alternate version of the value that is known to be in use. May include multiple values, delimited by a '|' (pipe) character.
+**deprecated**: (optional, 0..*) Abbreviated or alternate version of the value that is known to be in use, but not recommended for future use. May include multiple values, delimited by a '|' (pipe) character.
 
-**RegisteredURI**: (optional, 0..*) an authoritative registered identifier for the same value (same meaning or intention). May include multiple values, delimited by a '|' (pipe) character.
+**uri**: (optional, 0..*) an authoritative registered identifier for the same value (same meaning or intention). May include multiple values, delimited by a '|' (pipe) character.
 
-**OnlineInformation**: (*MANDATORY*, 1..*, nilable) a URL that will get an HTML document provide information about the meaning and usage of the value. If no resource is available, use the value nil:missing. May include multiple values, delimited by a '|' (pipe) character.
+**url**: (*MANDATORY*, 1..*, nilable) a URL that will get an HTML document provide information about the meaning and usage of the value. If no resource is available, use the value nil:missing. May include multiple values, delimited by a '|' (pipe) character.
 
-**TargetField**: (optional, 0..*) scoped name of content elements for which the value is applicable. Names maybe scoped using well known namespace abbreviations, but recommended practice is to provide a binding between namespace abbreviations used here and namespace URIs in the Comment field. May include multiple values, delimited by a '|' (pipe) character.
+**target**: (optional, 0..*) scoped name of content elements for which the value is applicable. Names maybe scoped using well known namespace abbreviations, but recommended practice is to provide a binding between namespace abbreviations used here and namespace URIs in the Comment field. May include multiple values, delimited by a '|' (pipe) character.
 
-**Owner**: (*MANDATORY*, exactly one, not nilable) Name of organization or person who is the steward for the value or originally defined the value.
+**owner**: (*MANDATORY*, exactly one, not nilable) Name of organization or person who is the steward for the value or originally defined the value.
 
-**ResourceType**: (optional, 0..*) a term to categorize the kind of resource identified by the value. [we need an accompanying table to provide resource type definitions...]. May include multiple values, delimited by a '|' (pipe) character.
+**resource_type**: (optional, 0..*) a term to categorize the kind of resource identified by the value. [we need an accompanying table to provide resource type definitions...]. May include multiple values, delimited by a '|' (pipe) character.
 
-**Registrant**: (*MANDATORY*, exactly one, nilable) Name of person who added the value to this lookup table resource.
+**registrant**: (*MANDATORY*, exactly one, nilable) Name of person who added the value to this lookup table resource.  Convention is to use GitHub name if the registrant has one. Some other URI (e.g. ORCID) is next choice, otherwise please provide a full name (firstName middleInitial lastName).
 
-**Comment**: (optional, 0..1) Free text additional information.
+**comments**: (optional, 0..1) Free text additional information.  Please explain the intention of the identifier and provide any recommendations for its use and interpretation.
 
 ###Usage###
 [to do--we need to populate a seed table, coming soooooon...]
