@@ -4,6 +4,8 @@ In order for software client to utilize a link, it first must understand the URI
 
 see [Content model for hypermedia affordances](http://usgin.github.io/usginspecs/ContentModelForLinks.htm) for a complete discussion
 
+see [W3C XLinks Recommendation](http://www.w3.org/TR/xlink11/) for some similar thoughts from the XML community - unfortunately without widespread adoption. 
+
 ----------
 
 ## Table 6. Proposed properties for useful machine-actionable links ##
